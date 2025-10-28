@@ -1,0 +1,9 @@
+{
+  "name": "Jurvis - Personal AI Assistant",
+  "description": "A voice-controlled AI assistant that can understand commands, talk back, and control web actions.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "prompt": ""
+}
